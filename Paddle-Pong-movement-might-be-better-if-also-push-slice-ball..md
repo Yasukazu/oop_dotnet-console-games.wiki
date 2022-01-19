@@ -1,0 +1,1 @@
+Enter key hit around paddle hit makes the ball speed up.
